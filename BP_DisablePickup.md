@@ -8,4 +8,4 @@
 | Destroyed After Use | Boolean | Will the pickup be destroyed after the first use? |
 
 ### What does it do?
-The crystal skull is a powerful relic that is capable of supernatural powers. Players receive a new life if they interact with the skull.
+The disable pickup is able to prevent other players from interacting with any pickups. This will only be for a set amount of time.
