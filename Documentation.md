@@ -11,17 +11,18 @@ Obstacles can be interacted with by each player, these will often stay in the en
 Finally, design tools are used to help designers and artists place or create content in game. There are a couple of tools available but in the future these will be expanded upon to provide more power to the designers and artists.
 
 ### Pickups
-* BP_CrystalSkullPickup
-* BP_DisablePickup
-* BP_FreezePickup
-* BP_InvisibilityPickup
-* BP_SpeedBoostPickup
-* BP_SpeedsterPickup
+* [BP_CrystalSkullPickup](https://github.com/Seafire/UnrealAmazaballz/wiki/BP_CrystalSkullPickup)
+* [BP_DisablePickup](https://github.com/Seafire/UnrealAmazaballz/wiki/BP_DisablePickup)
+* [BP_FreezePickup](https://github.com/Seafire/UnrealAmazaballz/wiki/BP_FreezePickup)
+* [BP_InvisibilityPickup](https://github.com/Seafire/UnrealAmazaballz/wiki/BP_InvisibilityPickup)
+* [BP_MirrorPickup](https://github.com/Seafire/UnrealAmazaballz/wiki/BP_MirrorPickup)
+* [BP_SpeedBoostPickup](https://github.com/Seafire/UnrealAmazaballz/wiki/BP_SpeedBoostPickup)
+* [BP_SpeedsterPickup](https://github.com/Seafire/UnrealAmazaballz/wiki/BP_SpeedsterPickup)
 
 ### Obstacles
-* BP_HoleObstacle
-* BP_PitObstacle
+* [BP_HoleObstacle](https://github.com/Seafire/UnrealAmazaballz/wiki/BP_HoleObstacle)
+* [BP_PitObstacle](https://github.com/Seafire/UnrealAmazaballz/wiki/BP_PitObstacle)
 
 ### Design Tools
-* BP_ProceduralLevelGenerator
+* [BP_ProceduralLevelGenerator](https://github.com/Seafire/UnrealAmazaballz/wiki/BP_ProceduralLevelGenerator)
 * TODO: Vertex Painter (Conor)
