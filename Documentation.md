@@ -1,0 +1,27 @@
+# Documentation
+In this section, assets created for this game will be documented. Here you should be able to find all of the information you need in order to use an in game asset.
+
+## Asset Types
+For this game the developers have created different types of assets for different game mechanics and tools. These types are: **pickups**, **obstacles**, and **design tools**.
+
+Pickups allow the players to interact with them, and generally tend to destroy after they have collided with a player. They also tend to have an instant effect, but some effects can also be timed to last a set amount of time.
+
+Obstacles can be interacted with by each player, these will often stay in the environment as lingering dangers, but can be set to destroy after one use. Obstacles will can have either a lasting effect on the player as they are colliding with it, or they can have an instant effect.
+
+Finally, design tools are used to help designers and artists place or create content in game. There are a couple of tools available but in the future these will be expanded upon to provide more power to the designers and artists.
+
+### Pickups
+* BP_CrystalSkullPickup
+* BP_DisablePickup
+* BP_FreezePickup
+* BP_InvisibilityPickup
+* BP_SpeedBoostPickup
+* BP_SpeedsterPickup
+
+### Obstacles
+* BP_HoleObstacle
+* BP_PitObstacle
+
+### Design Tools
+* BP_ProceduralLevelGenerator
+* TODO: Vertex Painter (Conor)
