@@ -4,9 +4,9 @@
 | Name | Type | Description |
 | --- | --- | --- |
 | Chunk Names | String Array | Names of the chunks that should be used to randomly generate this level. |
-| Starting Chunks | String Array | Names of the chunks that should always appear at the start of this level. |
 | Chunk Size X | Float | How wide can chunks be? |
 | Chunk Size Y | Float | How long can chunks be? |
+| Random Rotation | Bool | Should each chunk randomly rotate itself? |
 | Map Size X | Int | How many chunks along the x axis? |
 | Map Size Y | Int | How many chunks along the y axis? |
 
