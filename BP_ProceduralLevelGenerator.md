@@ -31,7 +31,7 @@ This section will talk through how to add this procedural level generator to a n
 2. In the levels window, select `Persistent Level` by double clicking on it.
 3. Click the `Levels` drop down box just above and select `Create New...`.
 4. Select the place you would like to save this chunk (same place as the map will do fine), as well as the name of this chunk.
-5. You should see your new chunk appear **underneath** `Persistent Level` in the levels window, double click it.
+5. You should see your new chunk appear **underneath** `Persistent Level` in the levels window, double click your new chunk.
 6. Now click back to the world outliner, and add a 10 x 10 cube at the **origin**.  
 **NOTE: make sure all chunks are within the same size (in this case within a 10 x 10 scale) and are located at the origin.**
 7. Now hide the chunk you just created by clicking the eye icon to the left of the chunk name in the `Levels` window.
