@@ -14,7 +14,7 @@ This small guide assumes you have knowledge on how to use the procedural level g
 8. Set the maximum power level to the level you want players to work up to (e.g. 100).
 9. In order to place the starting point for the game, please simulate the level to see where chunks generate.
 10. Select the first chunk you want to begin at and record the position of that chunk.
-11. Create two or three cubes for the ground and place them along the position of the initial chunk (depends on chunk size).
+11. Create two or three cubes for the starting ground chunks and manually place them along the position of the initial chunk (depends on chunk size). Place them along so they fit in with the generation.
 12. Simulate to see if you are positioning right (typically this goes up in 1000s, so add 1000 onto the highest value of the position for the starting chunk).
 13. Place the boulder at the very beginning and set the starting force to roll in the direction of the player (~30000).
 14. Then place the characters on the next chunk along.
