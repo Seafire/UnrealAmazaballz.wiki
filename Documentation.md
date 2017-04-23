@@ -19,6 +19,9 @@ Finally, design tools are used to help designers and artists place or create con
 * [BP_SpeedBoostPickup](https://github.com/Seafire/UnrealAmazaballz/wiki/BP_SpeedBoostPickup)
 * [BP_SpeedsterPickup](https://github.com/Seafire/UnrealAmazaballz/wiki/BP_SpeedsterPickup)
 
+These pickups are more tailored towards specific game modes and provide specific features:
+* [BP_OrbOfPowerPickup](https://github.com/Seafire/UnrealAmazaballz/wiki/BP_OrbOfPowerPickup)
+
 ### Obstacles
 * [BP_HoleObstacle](https://github.com/Seafire/UnrealAmazaballz/wiki/BP_HoleObstacle)
 * [BP_PitObstacle](https://github.com/Seafire/UnrealAmazaballz/wiki/BP_PitObstacle)
