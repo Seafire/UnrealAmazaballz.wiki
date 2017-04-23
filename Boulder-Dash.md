@@ -9,9 +9,9 @@ This small guide assumes you have knowledge on how to use the procedural level g
 3. Place some directional lighting into your level.
 4. Place `BP_ProceduralLevelGenerator` asset from `Amazeballz/Blueprints/Procedural/` into your level.
 5. Make sure you have setup your chunks as instructed in the BP_ProceduralLevelGenerator wiki page.
-6. Place `BP_Character` from `Amazeballz/Blueprints/Characters/` into your level.
-7. Add a power component to the character in the level.
-8. Set the maximum power level to the level you want players to work up to (e.g. 100).
+6. Place `BP_PC` from `Amazeballz/Blueprints/Characters/` into your level.
+7. Look at the `C_Power` component for this character.
+8. Set the maximum power level to the level you want players to work up to (e.g. 100) via the `Maximum Power` field.
 9. In order to place the starting point for the game, please simulate the level to see where chunks generate.
 10. Select the first chunk you want to begin at and record the position of that chunk.
 11. Create two or three cubes for the starting ground chunks and manually place them along the position of the initial chunk (depends on chunk size). Place them along so they fit in with the generation.
