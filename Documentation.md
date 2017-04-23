@@ -24,6 +24,8 @@ These pickups are more tailored towards specific game modes and provide specific
 
 ### Obstacles
 * [BP_HoleObstacle](https://github.com/Seafire/UnrealAmazaballz/wiki/BP_HoleObstacle)
+* [BP_LaserObstacle](https://github.com/Seafire/UnrealAmazaballz/wiki/BP_LaserObstacle)
+* [BP_MovingObstacle](https://github.com/Seafire/UnrealAmazaballz/wiki/BP_MovingObstacle)
 * [BP_PitObstacle](https://github.com/Seafire/UnrealAmazaballz/wiki/BP_PitObstacle)
 
 ## Design Tools
