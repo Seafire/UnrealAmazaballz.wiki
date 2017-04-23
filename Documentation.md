@@ -30,7 +30,7 @@ Finally, design tools are used to help designers and artists place or create con
 * [BP_MovingObstacle](https://github.com/Seafire/UnrealAmazaballz/wiki/BP_MovingObstacle)
 * [BP_PitObstacle](https://github.com/Seafire/UnrealAmazaballz/wiki/BP_PitObstacle)
 
-## Design Tools
+### Design Tools
 These are tools specifically developed for this project in order to help smooth the development pipeline.
 
 * [BP_ProceduralLevelGenerator](https://github.com/Seafire/UnrealAmazaballz/wiki/BP_ProceduralLevelGenerator)
